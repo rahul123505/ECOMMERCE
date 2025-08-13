@@ -1,0 +1,26 @@
+.products{
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+    padding: 3%
+}
+
+ .card-img-top{
+    width: 100%;
+ }
+ .color-main{
+   color: rgb(48, 121, 247);
+ }
+ .heading-first{
+    color: rgb(48, 121, 247);
+ }
+ .animated-heading{
+ transition: transform 0.5s linear;
+}
+.animated-heading:hover{
+ transform: scale(1.1);
+
+ }
+ 
+
+ 
